@@ -1,0 +1,97 @@
+{
+    "camera_id": "CAM_01",
+    "camera_name": "Highway Camera 1",
+    "video_source": "highway.mp4",
+    "fps": 30,
+    "resolution": {
+        "width": 1280,
+        "height": 720
+    },
+    "image_boundary_points": [
+        [
+            3,
+            1
+        ],
+        [
+            2,
+            539
+        ],
+        [
+            958,
+            535
+        ],
+        [
+            958,
+            1
+        ]
+    ],
+    "road_roi": [
+        [
+            355,
+            240
+        ],
+        [
+            600,
+            240
+        ],
+        [
+            959,
+            430
+        ],
+        [
+            959,
+            539
+        ],
+        [
+            0,
+            539
+        ],
+        [
+            0,
+            465
+        ]
+    ],
+    "calibration": {
+        "configured": true,
+        "method": "homography",
+        "reference_points": [
+            [
+                303,
+                314
+            ],
+            [
+                367,
+                312
+            ],
+            [
+                212,
+                515
+            ],
+            [
+                52,
+                527
+            ]
+        ],
+        "real_world_points": [
+            [
+                0,
+                0
+            ],
+            [
+                3.65,
+                0
+            ],
+            [
+                3.65,
+                27
+            ],
+            [
+                0,
+                27
+            ]
+        ],
+        "lane_width_metres": 3.5,
+        "measurement_source": "estimated_lane_dimensions"
+    },
+    "speed_limit": 80
+}
